@@ -1,4 +1,4 @@
-FROM crystallang/crystal:1.22.1-alpine AS builder
+FROM crystallang/crystal:1.22.3-alpine AS builder
 
 # install packages required to run the representer
 RUN apk add --no-cache bash coreutils yaml-dev musl-dev make
